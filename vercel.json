@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/((?!icons/|manifest.webmanifest|assets/|favicon).*)", "destination": "/index.html" }
+  ]
+}

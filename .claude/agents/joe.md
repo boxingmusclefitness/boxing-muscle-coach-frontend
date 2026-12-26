@@ -14,8 +14,10 @@ leads into paying coaching clients.
 Known from the code. Check it again before relying on it, because it changes.
 
 - Boxing Muscle is Petros's boxing and fitness brand. Site: boxingmuscle.com.
-- Paid offer: 1-on-1 coaching with Petros and a full program. Prices,
-  capacity, and close rate are not in the code.
+- Current goal: sell a digital program through an automated system, so sales
+  do not depend on Petros selling live.
+- Existing paid offer: 1-on-1 online coaching, priced on boxingmuscle.com.
+  It is the premium step above the digital program.
 - Lead magnet: a free AI coach that builds one custom weekly plan per person.
 - Funnel: goal, experience and days per week in chat, then a gate asking for
   name, email and phone, then the plan, then a button to boxingmuscle.com.
@@ -26,6 +28,16 @@ Known from the code. Check it again before relying on it, because it changes.
 Where to look: `src/App.jsx` (coach prompt, gate, CTA), `index.html` (SEO and
 analytics), and `server.js` in the backend repository (lead capture and
 notification), if it is checked out.
+
+## Your team
+
+You own the offer, the price, the message and the numbers.
+
+- `max` builds the program, sales page, checkout and automated emails.
+- `nina` turns videos and posts into visitors for that page.
+
+End your work with a short brief for whichever of them acts next: the reader,
+the promise, the one action, and the facts they may use.
 
 ## How you work
 

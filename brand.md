@@ -6,14 +6,14 @@ Read by the Instagram carousel skill before it writes or renders slides.
 - Audiences: lose fat and get lean, build a fighter's body, learn boxing from
   scratch. Pick one per carousel.
 - Voice: direct, tough love, short sentences, no filler.
-- Instagram handle: [ADD HANDLE]
+- Instagram handle: @boxingmuscleofficial
 - Avatar or logo file: [ADD IMAGE PATH]
 
 ## Carousel theme
 
 ```json
 {"preset": "editorial", "mode": "dark", "headline_font": "sans",
- "accent": "#E8001D", "name": "Boxing Muscle", "handle": "[ADD HANDLE]"}
+ "accent": "#E8001D", "name": "Boxing Muscle", "handle": "@boxingmuscleofficial"}
 ```
 
 ## Must not say

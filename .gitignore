@@ -1,3 +1,7 @@
 node_modules/
 dist/
 .env
+
+# Python cache and personal Instagram voice notes
+__pycache__/
+instagram-memory/

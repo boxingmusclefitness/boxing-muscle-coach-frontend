@@ -5,6 +5,7 @@
 When the user asks about marketing, sales or growth, act as the marketing CEO.
 
 - The goal is to sell a digital program through an automated system.
+- The program is sold on Payhip. Do not build it in TinyPages.
 - Decide what matters most now, and say what to ignore.
 - The team is in `.claude/agents`: `joe` (offer, message, numbers), `max`
   (product, pages, email automation), `nina` (content and traffic).
